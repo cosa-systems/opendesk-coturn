@@ -1,3 +1,10 @@
+## [1.4.6](https://gitlab.opencode.de/bmi/opendesk/components/platform-development/charts/opendesk-coturn/compare/v1.4.5...v1.4.6) (2026-09-22)
+
+
+### Bug Fixes
+
+* **ci:** Migrate to new pipeline template ([8cd823e](https://gitlab.opencode.de/bmi/opendesk/components/platform-development/charts/opendesk-coturn/commit/8cd823e887f04da473335881a93fc1f29eabae34))
+
 ## [1.4.5](https://gitlab.opencode.de/bmi/opendesk/components/platform-development/charts/opendesk-coturn/compare/v1.4.4...v1.4.5) (2023-12-21)
 
 
