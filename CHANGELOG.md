@@ -1,3 +1,24 @@
+## [1.4.8](https://gitlab.opencode.de/bmi/opendesk/components/platform-development/charts/opendesk-coturn/compare/v1.4.7...v1.4.8) (2026-09-23)
+
+
+### Bug Fixes
+
+* **ci:** Force rebuild due to signing key rotation ([0387105](https://gitlab.opencode.de/bmi/opendesk/components/platform-development/charts/opendesk-coturn/commit/0387105cfc7a4c0f159cbfb230b1485b5c0a71d2))
+
+## [1.4.7](https://gitlab.opencode.de/bmi/opendesk/components/platform-development/charts/opendesk-coturn/compare/v1.4.6...v1.4.7) (2026-09-23)
+
+
+### Bug Fixes
+
+* **ci:** Force rebuild due to missing signature ([eed2785](https://gitlab.opencode.de/bmi/opendesk/components/platform-development/charts/opendesk-coturn/commit/eed27854d9a2b79e2b526223e483e1f9f443c4ab))
+
+## [1.4.6](https://gitlab.opencode.de/bmi/opendesk/components/platform-development/charts/opendesk-coturn/compare/v1.4.5...v1.4.6) (2026-09-22)
+
+
+### Bug Fixes
+
+* **ci:** Migrate to new pipeline template ([8cd823e](https://gitlab.opencode.de/bmi/opendesk/components/platform-development/charts/opendesk-coturn/commit/8cd823e887f04da473335881a93fc1f29eabae34))
+
 ## [1.4.5](https://gitlab.opencode.de/bmi/opendesk/components/platform-development/charts/opendesk-coturn/compare/v1.4.4...v1.4.5) (2023-12-21)
 
 
